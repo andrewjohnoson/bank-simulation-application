@@ -3,7 +3,7 @@
 ## Technology Stack
 
 Application was written as part of backend development training.
-The development was the result of studying **Java Core**, **_Spring Core_** and partially **Multithreading**.
+The development was the result of studying **Java Core**, **_Spring Core_**, **SOLID principles** and partially **Multithreading**.
 
 ## Description
 
